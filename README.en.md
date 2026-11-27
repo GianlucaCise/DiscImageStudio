@@ -4,7 +4,7 @@
 
 ![Banner](docs/images/DiscImageStudio_Banner_2.png)
 
-<h2>An all-in-one tool for generating and burning visible images onto optical discs</h2>
+<h2>Un tool tutto in uno per generare e masterizzare immagini visibili su dischi ottici</h2>
 
 Disc Image Studio is a multi-platform disc-surface image generation and burning tool that helps you etch images visible to the naked eye onto any DVD / CD / single-layer Blu-ray disc with any recorder.
 
@@ -23,7 +23,7 @@ Disc Image Studio is a multi-platform disc-surface image generation and burning 
 
 ---
 
-## Results
+## Risultati
 
 <p align="center">
   <img src="docs/images/case1.jpg" alt="Disc artwork example" height="300">
@@ -33,9 +33,9 @@ Disc Image Studio is a multi-platform disc-surface image generation and burning 
 
 ---
 
-## Overview
+## Introduzione
 
-Disc Image Studio converts an image into data that meets the physical-layer constraints of CD, DVD, and single-layer BD-R discs. After burning, the disc surface displays a pattern visible to the naked eye.
+Disc Image Studio converte immagini in dati che meets the physical-layer constraints of CD, DVD, and single-layer BD-R discs. Dopo la masterizzazione, La superficie del disco mostra un'immagine visibile ad occhio nudo.
 
 ## Interface Preview
 
@@ -47,25 +47,25 @@ Disc Image Studio converts an image into data that meets the physical-layer cons
 
 ---
 
-## Quick Start
+## Guida Rapida
 
 On Windows x64, download and run the file ending in `win-x64.exe`; on Windows 11 ARM64, choose the native `win-arm64.exe` build. On Linux or macOS, download the **experimental CLI** archive for your CPU, extract it and run `./disc-image-studio --help`. Each release package includes the .NET runtime. [GitHub Releases](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases)
 
-### 1. Create a Project
+### 1. Creare un progetto
 
 Choose CD, DVD, or Blu-ray on the home page, specify an output location, and create the project.
 
-### 2. Design the Disc Surface
+### 2. Progettare la superficie del disco
 
 Click **Import images** on the Design page, or drag one or multiple images (PNG, JPEG, BMP, TIFF, GIF, and `.svg` vector artwork up to 32 MiB) from Explorer onto the page. Arrange them using layers, and adjust dithering, gamma, brightness, and grayscale levels in the **Tone** panel on the right. Vector `.svg` layers retain sharp vector rendering and `viewBox` proportions while editing and rasterize on demand for preview and export; SVG parsing uses `SharpVectors` with external resources and scripts ignored, and complex `<filter>` effects, masks, or advanced CSS class selectors may degrade or be ignored (flattened static-path SVGs are recommended).
 
-### 3. Preview and Export
+### 3. Anteprima ed Esportazione
 
 Check the disc projection on the Preview page, then generate an ISO / RAW / WAV+CUE on the Export page, or use live burning to write directly to a blank disc.
 
 Live burning is experimental. Use only expendable test media.
 
-## Features
+## Funzionalità
 
 ### Disc Data Generation
 
